@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="waveMain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5FAFE"/>
+      <stop offset="0.55" stop-color="#EFF7FC"/>
+      <stop offset="1" stop-color="#E7F2FB"/>
+    </linearGradient>
+    <linearGradient id="waveSoft" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="waveAccent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D6E9F8" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#CBE2F5" stop-opacity="0.42"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#FFFFFF"/>
+  <path d="M0 588 C 250 500, 520 546, 790 486 C 1050 428, 1310 318, 1600 268 L1600 1000 L0 1000 Z" fill="url(#waveMain)"/>
+  <path d="M0 742 C 300 664, 620 722, 900 640 C 1160 566, 1390 528, 1600 492 L1600 1000 L0 1000 Z" fill="url(#waveSoft)"/>
+  <path d="M0 906 C 340 862, 640 908, 920 866 C 1210 822, 1400 802, 1600 792 L1600 1000 L0 1000 Z" fill="url(#waveAccent)"/>
+</svg>
