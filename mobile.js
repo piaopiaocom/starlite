@@ -235,21 +235,7 @@
     });
   }
   if (mq.matches) build();
-  var sub = root.querySelector(".sustain-head .sustain-module-sub, .sustain-report-actions .sustain-module-sub");
-  var actions = root.querySelector(".sustain-report-actions");
-  var subHome = null;
-  function placeSub(enabled) {
-    if (!sub || !actions) return;
-    if (enabled) {
-      if (!subHome) subHome = { parent: sub.parentNode, next: sub.nextSibling };
-      if (sub.parentNode !== actions) actions.insertBefore(sub, actions.firstChild);
-    } else if (subHome && sub.parentNode === actions) {
-      subHome.parent.insertBefore(sub, subHome.next);
-    }
-  }
-  placeSub(mq.matches);
   var onChange = function (e) {
-    placeSub(e.matches);
     if (e.matches) build();
     else release();
   };
